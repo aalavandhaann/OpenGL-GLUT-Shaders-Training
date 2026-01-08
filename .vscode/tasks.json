@@ -1,0 +1,48 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and RUN with GLFW By Anuj Sir",
+            "type": "cppbuild",
+            "command": "g++",
+            "args": [
+                "-g",
+                "${workspaceFolder}/src/utils/*.cpp",
+                "${workspaceFolder}/src/${input:cppFilePrompt}",
+                "${workspaceFolder}/external/glad/src/glad.c",
+                "-o",
+                "${workspaceFolder}/build/${input:outputName}",
+                "-I",
+                "${workspaceFolder}/include",
+                "-I",
+                "${workspaceFolder}/external/glad/include",
+                "-I",
+                "${HOME}/.local/include",
+                "-L",
+                "${workspaceFolder}/lib",
+                "-lGL",
+                "-lglfw",
+                "&&",
+                "${workspaceFolder}/build/${input:outputName}"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+    ],
+    "inputs": [
+        {
+            "id": "cppFilePrompt",
+            "type": "promptString",
+            "description": "Enter the file to be compiled",
+            "default": "main.cpp"
+        },
+        {
+            "id": "outputName",
+            "type": "promptString",
+            "description": "Enter the name of the output",
+            "default": "output"
+        }
+    ]
+}

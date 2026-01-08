@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug GLUT",
+            "type": "cppdbg",
+            "program": "${workspaceRoot}/build/${input:outputName}",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb",
+            "preLaunchTask": "Build with GLUT By Anuj Sir"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "outputName",
+            "type": "promptString",
+            "description": "Enter the name of the output",
+            "default": "output"
+        }
+    ]
+}

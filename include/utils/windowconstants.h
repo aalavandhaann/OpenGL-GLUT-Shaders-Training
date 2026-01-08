@@ -1,0 +1,10 @@
+#ifndef WINDOWCONSTANTS_H
+#define WINDOWCONSTANTS_H
+
+
+#define GLFW_ALL_SUCCESS 10;
+#define GLFW_INIT_FAIL 1;
+#define GLFW_WINDOW_CREATE_FAIL 2;
+#define GLFW_PROC_FAIL 3;
+
+#endif
